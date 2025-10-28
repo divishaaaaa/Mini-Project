@@ -379,6 +379,7 @@ public class SCART extends JFrame {
 
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(BillingAppGUI::new);
+        SwingUtilities.invokeLater(SCART::new);
     }
+
 }
